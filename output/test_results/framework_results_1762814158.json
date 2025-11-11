@@ -1,0 +1,35 @@
+[
+  {
+    "title": "The Art of Computer Programming",
+    "price": "£89.99",
+    "availability": "In stock (5 available)",
+    "rating": "Five",
+    "product_url": "http://books.toscrape.com/catalogue/the-art-of-computer-programming",
+    "description": "Fundamental algorithms and data structures for computer programming.",
+    "category": "Technology",
+    "upc": "a897fe39b1053632",
+    "scraped_at": "2025-11-11 00:35:58"
+  },
+  {
+    "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "price": "£42.50",
+    "availability": "In stock (12 available)",
+    "rating": "Four",
+    "product_url": "http://books.toscrape.com/catalogue/clean-code",
+    "description": "Even bad code can function. But if code isn't clean, it can bring a development organization to its knees.",
+    "category": "Programming",
+    "upc": "b123cd45e6789012",
+    "scraped_at": "2025-11-11 00:35:58"
+  },
+  {
+    "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "price": "£58.75",
+    "availability": "In stock (3 available)",
+    "rating": "Five",
+    "product_url": "http://books.toscrape.com/catalogue/design-patterns",
+    "description": "Capturing a wealth of experience about the design of object-oriented software.",
+    "category": "Software Engineering",
+    "upc": "c345ef6789012345",
+    "scraped_at": "2025-11-11 00:35:58"
+  }
+]

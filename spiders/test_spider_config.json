@@ -1,0 +1,38 @@
+{
+  "name": "test_spider",
+  "type": "base",
+  "description": "Automatically generated base spider",
+  "scraping_rules": {
+    "allowed_domains": [
+      "example.com"
+    ],
+    "start_urls": [
+      "https://example.com"
+    ],
+    "js_render": false,
+    "max_depth": 2,
+    "request_delay": 2.0,
+    "timeout": 30,
+    "max_pages": 100
+  },
+  "extraction_rules": {
+    "auto_detect": true,
+    "fields": {
+      "title": {
+        "selector": "h1, .title",
+        "required": true
+      },
+      "content": {
+        "selector": ".content, .description"
+      }
+    }
+  },
+  "output_settings": {
+    "format": "json",
+    "batch_size": 100
+  },
+  "anti_detection": {
+    "user_agent_rotation": true,
+    "proxy_rotation": false
+  }
+}

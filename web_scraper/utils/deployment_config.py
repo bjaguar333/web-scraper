@@ -3,8 +3,19 @@ import json
 import yaml
 from typing import Dict, List, Any, Optional
 from pathlib import Path
-import docker
-from kubernetes import client, config
+
+# Mock imports for testing - replace with actual imports when dependencies are installed
+try:
+    import docker
+    from kubernetes import client, config
+    HAS_DOCKER = True
+    HAS_KUBERNETES = True
+except ImportError:
+    HAS_DOCKER = False
+    HAS_KUBERNETES = False
+    docker = None
+    client = None
+    config = None
 
 
 class DeploymentConfig:

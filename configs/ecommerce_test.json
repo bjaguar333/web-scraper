@@ -1,0 +1,68 @@
+{
+  "name": "ecommerce_test_spider",
+  "type": "ecommerce",
+  "description": "Test spider for complex e-commerce website scraping",
+  "scraping_rules": {
+    "allowed_domains": ["books.toscrape.com"],
+    "start_urls": ["http://books.toscrape.com/"],
+    "js_render": false,
+    "max_depth": 3,
+    "request_delay": 1.0,
+    "timeout": 30,
+    "max_pages": 50,
+    "respect_robots": true
+  },
+  "extraction_rules": {
+    "product": {
+      "selector": "article.product_pod",
+      "fields": {
+        "title": {
+          "selector": "h3 a",
+          "attr": "title",
+          "required": true
+        },
+        "price": {
+          "selector": "p.price_color",
+          "processor": "extract_number"
+        },
+        "availability": {
+          "selector": "p.instock.availability",
+          "processor": "clean_text"
+        },
+        "rating": {
+          "selector": "p.star-rating",
+          "attr": "class"
+        },
+        "product_url": {
+          "selector": "h3 a",
+          "attr": "href"
+        }
+      }
+    }
+  },
+  "navigation_rules": {
+    "pagination": {
+      "next_page_selector": "li.next a"
+    },
+    "follow_links": {
+      "selectors": ["article.product_pod h3 a"],
+      "allowed_patterns": ["/catalogue/"],
+      "max_links": 10
+    }
+  },
+  "output_settings": {
+    "format": "json",
+    "batch_size": 10,
+    "output_dir": "output/test_results"
+  },
+  "anti_detection": {
+    "user_agent_rotation": true,
+    "proxy_rotation": false,
+    "request_throttling": true,
+    "browser_fingerprinting": false
+  },
+  "monitoring": {
+    "log_level": "INFO",
+    "metrics_enabled": true
+  }
+}

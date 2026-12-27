@@ -1,4 +1,4 @@
-# WEB_SCRAPER - AI-Powered Web Scraping Framework
+# WEB SCRAPER - AI-Powered Web Scraping Framework
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue" alt="Python Version">
